@@ -13,15 +13,15 @@ Each task demonstrates practical implementation using Python, Pandas, NumPy, Sci
 ```text
 neurofive-ml-track/
 │
-├── Customer_Churn_Prediction_task5.ipynb
-├── Ensemble_Learning_RandomForest_vs_XGBoost.ipynb
-├── Handling_Imbalanced_&_Messy_Real_World_Data.ipynb
-├── House_Price_Prediction_task3.ipynb
-├── ML_Pipeline_Feature_Engineering.ipynb
-├── Model_Evaluation_&_Hyperparameter_Tuning_task4.ipynb
-├── README.md
-├── Titanic_Classification_Task2.ipynb
-└── neurofive_ml_track_task1.py
+├── Week_01_Task_Titanic_EDA.py
+├── Week_02_Task_Titanic_Classification.ipynb
+├── Week_03_Task_House_Price_Prediction.ipynb
+├── Week_04_Task_Model_Evaluation_and_Hyperparameter_Tuning.ipynb
+├── Week_05_Task_Customer_Churn_Prediction.ipynb
+├── Week_06_Task_ML_Pipeline_Feature_Engineering.ipynb
+├── Week_07_Task_Handling_Imbalanced_and_Messy_Data.ipynb
+├── Week_08_Task_Ensemble_Learning_RandomForest_vs_XGBoost.ipynb
+└── README.md
 ```
 
 ---
